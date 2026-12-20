@@ -1,0 +1,12 @@
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  act-sha:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: srobroek/grp-xfer-test/actions/hello@23403ba440939377f54e333d6c1ce40f5c56250a
+  act-tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: srobroek/grp-xfer-test/actions/hello@v1
