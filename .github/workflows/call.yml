@@ -1,0 +1,13 @@
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  reuse:
+    uses: srobroek/grp-xfer-test/.github/workflows/reuse.yml@23403ba440939377f54e333d6c1ce40f5c56250a
+  reuse-tag:
+    uses: srobroek/grp-xfer-test/.github/workflows/reuse.yml@v1
+  act:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: srobroek/grp-xfer-test/actions/hello@23403ba440939377f54e333d6c1ce40f5c56250a
+      - uses: srobroek/grp-xfer-test/actions/hello@v1
